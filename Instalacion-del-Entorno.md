@@ -48,7 +48,8 @@ $ minikube ip
        $ sudo nano /etc/hosts
       ```
      - Y agregamos las siguientes dos (2) líneas, colocando cómo IP la obtenida por medio del comando `minikube ip`:
-      ```bash
+     
+     ```bash
        <ip-de-minikube>   jenkins.codigofacilitio.local
        <ip-de-minikube>   hello.codigofacilito.local
       ```
