@@ -4,4 +4,4 @@
 > El código que utilizaremos para desplegar en **Kubernetes** desde **Jenkins** está [aquí](https://github.com/alvarolinarescabre/hello-python)
 
 
-1. [Práctica No. 1](https://github.com/alvarolinarescabre/jenkins-y-configuracion-de-pipelines/wiki/Practica-No.-1)
+1. [Instalación del Entorno](https://github.com/alvarolinarescabre/jenkins-y-configuracion-de-pipelines/wiki/Instalacion-del-Entorno)
