@@ -49,9 +49,9 @@ $ minikube ip
       ```
      - Y agregamos las siguientes dos (2) líneas, colocando cómo IP la obtenida por medio del comando `minikube ip`:
      ```bash
-       -ip-de-minikube-   jenkins.codigofacilitio.local
-       -ip-de-minikube-   hello.codigofacilito.local
-      ```
+       <ip-de-minikube>   jenkins.codigofacilitio.local
+       <ip-de-minikube>   hello.codigofacilito.local
+     ```
 - Una vez iniciado el **minikube**, aplicamos las plantillas de **ServiceAccounts**, **ClusterRole** y **ClusterRoleBinding** de **Kubernetes**, para que **Jenkins** pueda desplegar la aplicación en el cluster, para ello ejecutamos el siguiente comando:
 ```bash
 $ kubectl apply -f k8s/deployment.yaml
