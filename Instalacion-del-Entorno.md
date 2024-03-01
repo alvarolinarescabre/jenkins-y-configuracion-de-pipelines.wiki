@@ -32,7 +32,7 @@ $ helm upgrade --install jenkins jenkins/jenkins -n jenkins -f helm/jenkins-valu
 ```bash
 $ minikube ip
 ```
-* Editamos el fichero **hosts** de nuestro equipo para agregar la siguiente dos (2) líneas al final del archivo:
+- Editamos el fichero **hosts** de nuestro equipo para agregar la siguiente dos (2) líneas al final del archivo:
     - **Windows:** 
       ```cmd
       C:\ notepad C:\Windows\System32\Drivers\etc\hosts
