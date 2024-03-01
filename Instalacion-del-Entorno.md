@@ -56,7 +56,7 @@ $ minikube ip
 ```bash
 $ kubectl apply -f k8s/deployment.yaml
 ```
-- En nuestro navegador abrimos la dirección del **Jenkins**: `http://jenkins.codigofacilitio.local`y entramos utilizando el siguiente usuario y password:
+- En nuestro navegador abrimos la dirección del **Jenkins**: `http://jenkins.codigofacilitio.local` y entramos utilizando el siguiente usuario y password:
 ```bash
 Username: admin
 Password: Abc123***
