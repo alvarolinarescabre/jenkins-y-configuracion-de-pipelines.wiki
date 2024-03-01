@@ -1,4 +1,4 @@
-# Práctica No. 1
+# Práctica No. 2
 
 - Creamos en la raíz del directorio `hello-python` un archivo llamado `Jenkinsfile` y allí haremos nuestro **Pipeline Declarativo**.
 - El **Pipeline** tendrá el siguiente contenido:
