@@ -33,9 +33,9 @@ $ helm upgrade --install jenkins jenkins/jenkins -n jenkins -f helm/jenkins-valu
 $ minikube ip
 ```
 * Editamos el fichero **hosts** de nuestro equipo para agregar la siguiente dos (2) líneas al final del archivo:
-- **Windows:** Desde Notepad cómo **Administrador** -> C:\Windows\System32\Drivers\etc
-- **macOS:** sudo nano /private/etc/hosts
-- **Linux:** sudo nano /etc/hosts
+    - **Windows:** Desde Notepad cómo **Administrador** -> C:\Windows\System32\Drivers\etc
+    - **macOS:** sudo nano /private/etc/hosts
+    - **Linux:** sudo nano /etc/hosts
 ```bash
 <ip-de-minikube>   jenkins.codigofacilitio.local
 <ip-de-minikube>   hello.codigofacilito.local
