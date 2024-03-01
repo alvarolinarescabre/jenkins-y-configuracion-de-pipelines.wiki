@@ -13,8 +13,8 @@ pipeline {
     environment {
         APP_NAME        = 'hello-python'
     	REPO_URL        = 'ghcr.io'
-        REPO_USER       = 'alvarolinarescabre'
-        LOGIN_CREDS     = credentials('github_login')
+        REPO_USER       = '<colocar-tu-usuario-github>' <- Agregar tú usuario GitHub
+        LOGIN_CREDS     = credentials('github_login') <- Previo registrado en Jenkins
         K8S_DEPLOY_FILE = 'k8s/deployment.yaml'
     }
 
@@ -75,4 +75,4 @@ pipeline {
 }
 
 ```
-- Lo subimos a nuestro repo **GitHub**
+- Lo subimos a nuestro repo **GitHub**.
