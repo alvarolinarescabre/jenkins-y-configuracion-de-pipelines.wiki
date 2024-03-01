@@ -54,7 +54,7 @@ $ minikube ip
        ```
 - Una vez iniciado el **minikube**, aplicamos las plantillas de **ServiceAccounts**, **ClusterRole** y **ClusterRoleBinding** de **Kubernetes**, para que **Jenkins** pueda desplegar la aplicación en el cluster, para ello ejecutamos el siguiente comando:
 ```bash
-$ kubectl apply -f k8s/deployment.yaml
+$ kubectl apply -f k8s/jenkins-cluster-role.yaml
 ```
 - En nuestro navegador abrimos la dirección del **Jenkins**: `http://jenkins.codigofacilitio.local` y entramos utilizando el siguiente usuario y password:
 ```bash
