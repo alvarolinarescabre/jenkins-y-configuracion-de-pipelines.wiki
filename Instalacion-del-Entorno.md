@@ -122,6 +122,6 @@ Password: Abc123***
 
 - Entramos al **Git**: `https://git.codigofacilitio.local` y creamos un repo llamado `hello-python`:
 
-> **NOTA:** Las credenciales de **Gitea** son las mismas que las de **Jenkins**.
-
 - Subimos el código anteriormente descargado de **GitHub** al repo **Gitea**.
+
+  > **NOTA:** Las credenciales de **Gitea** son las mismas que las de **Jenkins**.
