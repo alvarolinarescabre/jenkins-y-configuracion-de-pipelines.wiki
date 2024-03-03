@@ -50,7 +50,7 @@ $ kubectl -n kube-system create secret tls mkcert --key key.pem --cert cert.pem
 
 - Habilitamos el **Ingress Controller Nginx** en **minikube**, más información [aquí](https://minikube.sigs.k8s.io/docs/tutorials/custom_cert_ingress/):
 ```bash
-$ minikube addons configure ingress -> kube-system/mkcert
+$ minikube addons configure ingress - (Cómo parámetro colocamos: kube-system/mkcert)
 $ minikube addons enable ingress
 ```
 
