@@ -121,7 +121,9 @@ Password: Abc123***
 ```
 
 - Entramos al **Gitea**: [https://git.codigofacilito.local](https://git.codigofacilito.local/) y creamos un repo llamado `hello-python`:
+```bash
+Username: git_admin
+Password: Abc123***
+```
 
 - Subimos el código anteriormente descargado de **GitHub** al repo **Gitea**.
-
-  > **NOTA:** Las credenciales de **Gitea** son las mismas que las de **Jenkins**.
