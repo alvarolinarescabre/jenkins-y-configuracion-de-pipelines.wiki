@@ -5,9 +5,10 @@
 $ git clone https://github.com/alvarolinarescabre/hello-python.git
 ```
 
-- Entramos al directorio del curso:
+- Entramos al directorio del curso y eliminamos el directorio `.git`:
 ```bash
 $ cd hello-python/
+$ rm -rf .git/
 ```
 
 - Instalaremos **minikube** según las siguientes [instrucciones](https://minikube.sigs.k8s.io/docs/start/).
@@ -119,4 +120,8 @@ Username: admin
 Password: Abc123***
 ```
 
+- Entramos al **Git**: `https://git.codigofacilitio.local` y creamos un repo llamado `hello-python`:
+
 > **NOTA:** Las credenciales de **Gitea** son las mismas que las de **Jenkins**.
+
+- Subimos el código anteriormente descargado de **GitHub** al repo **Gitea**.
