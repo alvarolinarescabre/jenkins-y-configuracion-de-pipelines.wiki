@@ -102,7 +102,7 @@ $ minikube ip
         <ip-de-minikube>   hello.codigofacilito.local
        ```
 
-- Obtenemosy grabamos para **minikube** el Certificado CA de `git.codigofacilito.local`:
+- Obtenemos y guardamos para **minikube** el Certificado CA de `git.codigofacilito.local`:
 ```bash
 $ openssl s_client -showcerts -connect git.codigofacilito.local:443 < /dev/null | openssl x509 -outform PEM > $HOME/.minikube/certs/rootCA-key.pem
 ```
@@ -120,7 +120,7 @@ Username: admin
 Password: Abc123***
 ```
 
-- Entramos al **Git**: `https://git.codigofacilitio.local` y creamos un repo llamado `hello-python`:
+- Entramos al **Gitea**: `https://git.codigofacilitio.local` y creamos un repo llamado `hello-python`:
 
 - Subimos el código anteriormente descargado de **GitHub** al repo **Gitea**.
 
