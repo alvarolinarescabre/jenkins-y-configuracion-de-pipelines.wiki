@@ -34,7 +34,7 @@ $ mkcert -key-file key.pem -cert-file cert.pem codigofacilito.local *.codigofaci
 
 - Configuramos **minikube** según las siguientes opciones:
 ```bash
-$ minikube config set cpu 4
+$ minikube config set cpus 4
 $ minikube config set memory 8192
 $ minikube config set insecure-registry git.codigofacilito.local
 ```
