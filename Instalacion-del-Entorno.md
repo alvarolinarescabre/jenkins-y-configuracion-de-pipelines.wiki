@@ -55,14 +55,9 @@ $ minikube addons configure ingress - (Cómo parámetro colocamos: kube-system/m
 $ minikube addons enable ingress
 ```
 
-- Una vez iniciado el **minikube**, aplicamos las plantillas de **ServiceAccounts**, **ClusterRole** y **ClusterRoleBinding** de **Kubernetes**, para que **Jenkins** pueda desplegar la aplicación en el cluster, en el **Namespace** `default`; para ello ejecutamos el siguiente comando:
+- Una vez iniciado el **minikube**, aplicamos las plantillas de dependencias de **Kubernetes**, esto para que **Jenkins** pueda desplegar la aplicación en el cluster, en el **Namespace** `default` y para ello ejecutamos el siguiente comando:
 ```bash
-$ kubectl apply -f k8s/jenkins-cluster-role.yaml
-```
-
-- Y también para los certificados de `codigofacilito.local` de **Jenkins** creamos un **Volume**; para ello ejecutamos el siguiente comando:
-```bash
-$ kubectl apply -f k8s/jenkins-ca-pvc.yaml
+$ kubectl apply -f k8s/jenkins-k8s-deps.yaml
 ```
 
 - Obtenemos la dirección IP de **minikube** con el siguiente comando:
