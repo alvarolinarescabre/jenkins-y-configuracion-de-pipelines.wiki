@@ -5,6 +5,6 @@
 
 
 0. [Instalación del Entorno](https://github.com/alvarolinarescabre/jenkins-y-configuracion-de-pipelines/wiki/Instalacion-del-Entorno)
-1. [Práctica No. 1](https://github.com/alvarolinarescabre/jenkins-y-configuracion-de-pipelines/wiki/Practica-No.-1)
-2. [Práctica No. 2](https://github.com/alvarolinarescabre/jenkins-y-configuracion-de-pipelines/wiki/Practica-No.-2)
-3. [Práctica No. 3](https://github.com/alvarolinarescabre/jenkins-y-configuracion-de-pipelines/wiki/Practica-No.-3)
+1. [Práctica No. 1](https://github.com/alvarolinarescabre/jenkins-y-configuracion-de-pipelines/wiki/Practica-No.-01)
+2. [Práctica No. 2](https://github.com/alvarolinarescabre/jenkins-y-configuracion-de-pipelines/wiki/Practica-No.-02)
+3. [Práctica No. 3](https://github.com/alvarolinarescabre/jenkins-y-configuracion-de-pipelines/wiki/Practica-No.-03)
