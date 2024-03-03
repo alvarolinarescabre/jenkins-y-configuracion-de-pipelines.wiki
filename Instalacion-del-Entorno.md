@@ -114,13 +114,13 @@ $ minikube config set EmbedCerts true
 $ minikube start
 ```
 
-- En nuestro navegador abrimos la dirección del **Jenkins**: [https://jenkins.codigofacilitio.local](https://jenkins.codigofacilitio.local) y entramos utilizando el siguiente usuario y password:
+- En nuestro navegador abrimos la dirección del **Jenkins**: [https://jenkins.codigofacilito.local](https://jenkins.codigofacilito.local) y entramos utilizando el siguiente usuario y password:
 ```bash
 Username: admin
 Password: Abc123***
 ```
 
-- Entramos al **Gitea**: [https://git.codigofacilitio.local](https://git.codigofacilitio.local/) y creamos un repo llamado `hello-python`:
+- Entramos al **Gitea**: [https://git.codigofacilito.local](https://git.codigofacilito.local/) y creamos un repo llamado `hello-python`:
 
 - Subimos el código anteriormente descargado de **GitHub** al repo **Gitea**.
 
