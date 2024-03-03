@@ -59,7 +59,7 @@ $ minikube addons enable ingress
 $ kubectl apply -f k8s/jenkins-cluster-role.yaml
 ```
 
-- Y también para los certificados de `codigofacilito.local`de **Jenkins** creamos un **Volume**; para ello ejecutamos el siguiente comando:
+- Y también para los certificados de `codigofacilito.local` de **Jenkins** creamos un **Volume**; para ello ejecutamos el siguiente comando:
 ```bash
 $ kubectl apply -f k8s/jenkins-ca-pvc.yaml
 ```
