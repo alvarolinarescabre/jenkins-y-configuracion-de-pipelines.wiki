@@ -19,7 +19,7 @@ $ cd hello-python/
 - Agregamos los siguientes repo de **Helm**:
    - [**Gitea**](https://gitea.com/gitea/helm-chart#installing)
    - [**Jenkins**](https://github.com/jenkinsci/helm-charts?tab=readme-ov-file#usage)
-   - [**Nginx**](https://github.com/nginxinc/helm-charts?tab=readme-ov-file#add-repository).
+   - [**Nginx**](https://github.com/nginxinc/helm-charts?tab=readme-ov-file#add-repository)
 
 - Actualizamos los repo **Helm** con el siguiente comando:
 ```bash
