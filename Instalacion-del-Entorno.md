@@ -1,7 +1,5 @@
 # Instalación del Entorno
 
-markdown: kramdown
-
 - Clonamos el repo de **GitHub** del curso con el siguiente comando:
 ```bash
 $ git clone https://github.com/alvarolinarescabre/hello-python.git
