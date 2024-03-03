@@ -65,16 +65,6 @@ $ kubectl apply -f k8s/jenkins-cluster-role.yaml
 $ kubectl apply -f k8s/jenkins-ca-pvc.yaml
 ```
 
-- Ahora vamos a instalar **Jenkins** por medio del comando `helm` y pasando los valores pre-configurados para el curso con **minikube**:
-```bash
-$ helm upgrade --install jenkins jenkins/jenkins -n jenkins -f helm/jenkins-values.yaml --create-namespace
-```
-
-- Luego instalamos **Gitea** por medio del comando `helm` y pasando los valores pre-configurados para el curso con **minikube**:
-```bash
-$ helm upgrade --install gitea gitea-charts/gitea -n gitea -f helm/gitea-values.yaml --create-namespace
-```
-
 - Obtenemos la dirección IP de **minikube** con el siguiente comando:
 ```bash
 $ minikube ip
@@ -102,6 +92,19 @@ $ minikube ip
         <ip-de-minikube>   hello.codigofacilito.local
        ```
 
+- Luego instalamos **Gitea** por medio del comando `helm` y pasando los valores pre-configurados para el curso con **minikube**:
+```bash
+$ helm upgrade --install gitea gitea-charts/gitea -n gitea -f helm/gitea-values.yaml --create-namespace
+```
+
+- Entramos al **Gitea**: [https://git.codigofacilito.local](https://git.codigofacilito.local/) y creamos un repo llamado `hello-python`:
+```bash
+Username: git_admin
+Password: Abc123***
+```
+
+- Subimos el código anteriormente descargado de **GitHub** al nuevo repo **Gitea** creado.
+
 - Obtenemos y guardamos para **minikube** el Certificado CA de `git.codigofacilito.local`:
 ```bash
 $ openssl s_client -showcerts -connect git.codigofacilito.local:443 < /dev/null | openssl x509 -outform PEM > $HOME/.minikube/certs/rootCA-key.pem
@@ -114,16 +117,14 @@ $ minikube config set EmbedCerts true
 $ minikube start
 ```
 
+
+- Ahora vamos a instalar **Jenkins** por medio del comando `helm` y pasando los valores pre-configurados para el curso con **minikube**:
+```bash
+$ helm upgrade --install jenkins jenkins/jenkins -n jenkins -f helm/jenkins-values.yaml --create-namespace
+```
+
 - En nuestro navegador abrimos la dirección del **Jenkins**: [https://jenkins.codigofacilito.local](https://jenkins.codigofacilito.local) y entramos utilizando el siguiente usuario y password:
 ```bash
 Username: admin
 Password: Abc123***
 ```
-
-- Entramos al **Gitea**: [https://git.codigofacilito.local](https://git.codigofacilito.local/) y creamos un repo llamado `hello-python`:
-```bash
-Username: git_admin
-Password: Abc123***
-```
-
-- Subimos el código anteriormente descargado de **GitHub** al repo **Gitea**.
