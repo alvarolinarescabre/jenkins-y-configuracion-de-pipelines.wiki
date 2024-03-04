@@ -13,7 +13,7 @@ pipeline {
 
     environment {
         APP_NAME        = 'hello-python'
-    	REPO_URL        = 'git.codigofacilito.local'
+    	REPO_NAME       = 'git.codigofacilito.local'
         REPO_USER       = 'git_admin'
         LOGIN_CREDS     = credentials('git_login')
         K8S_DEPLOY_FILE = 'k8s/deployment.yaml'
@@ -21,7 +21,7 @@ pipeline {
 
     options {
         ansiColor('xterm')
-        skipDefaultCheckout(true)
+        skipDefaultCheckout()
         buildDiscarder(logRotator(numToKeepStr: '10'))
     }
 
@@ -35,19 +35,19 @@ pipeline {
         stage('Build Image') {
             steps {
                 container('skaffold') {
-                    sh (label: 'Building Image', script: 'docker build . -t $REPO_URL/$REPO_USER/$APP_NAME:$BUILD_NUMBER')
-                    sh (label: 'Image Tagging', script: 'docker tag $REPO_URL/$REPO_USER/$APP_NAME:$BUILD_NUMBER $REPO_URL/$REPO_USER/$APP_NAME:latest')
+                    sh (label: 'Building Image', script: 'docker build . -t $REPO_NAME/$REPO_USER/$APP_NAME:$BUILD_NUMBER')
+                    sh (label: 'Image Tagging', script: 'docker tag $REPO_NAME/$REPO_USER/$APP_NAME:$BUILD_NUMBER $REPO_NAME/$REPO_USER/$APP_NAME:latest')
                     sh (label: 'Docker Image List', script: 'docker image list')
                 }
             }
         }
 
-        stage('Push Image to GitHub') {
+        stage('Push Image to Git') {
             steps {
                 container('skaffold') {
-                    sh (label: 'Login GitHub', script: "echo $LOGIN_CREDS_PSW | docker login  --username $LOGIN_CREDS_USR --password-stdin $REPO_URL")
-                    sh (label: "Push image ${env.BUILD_NUMBER}", script: "docker push $REPO_URL/$REPO_USER/$APP_NAME:$BUILD_NUMBER")
-                    sh (label: "Push image 'latest'", script: "docker push $REPO_URL/$REPO_USER/$APP_NAME:latest")
+                    sh (label: 'Login GitHub', script: "echo $LOGIN_CREDS_PSW | docker login  --username $LOGIN_CREDS_USR --password-stdin $REPO_NAME")
+                    sh (label: "Push image ${env.BUILD_NUMBER}", script: "docker push $REPO_NAME/$REPO_USER/$APP_NAME:$BUILD_NUMBER")
+                    sh (label: "Push image 'latest'", script: "docker push $REPO_NAME/$REPO_USER/$APP_NAME:latest")
                 }
             }
         }
