@@ -32,11 +32,25 @@ $ helm repo update
 $ mkcert -key-file key.pem -cert-file cert.pem codigofacilito.local *.codigofacilito.local
 ```
 
-- Configuramos **minikube** según las siguientes opciones, más información [aquí](https://minikube.sigs.k8s.io/docs/handbook/registry/):
+- Configuramos **minikube** según las siguientes opciones:
 ```bash
 $ minikube config set cpus 4
 $ minikube config set memory 8192
 $ minikube config set insecure-registry git.codigofacilito.local
+```
+
+- Configuramos el repo privado del tipo **Docker Registry**, con los siguientes datos, más información [aquí](https://minikube.sigs.k8s.io/docs/handbook/registry/):
+```bash
+Do you want to enable AWS Elastic Container Registry? [y/n]: n
+
+Do you want to enable Google Container Registry? [y/n]: n
+
+Do you want to enable Docker Registry? [y/n]: y
+-- Enter docker registry server url: https://git.codigofacilito.local
+-- Enter docker registry username: git_admin
+-- Enter docker registry password: 
+
+Do you want to enable Azure Container Registry? [y/n]: n
 ```
 
 - Iniciamos **minikube** con el siguiente comando:
