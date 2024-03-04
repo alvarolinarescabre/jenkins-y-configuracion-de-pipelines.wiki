@@ -51,6 +51,9 @@ Do you want to enable Docker Registry? [y/n]: y
 -- Enter docker registry password: 
 
 Do you want to enable Azure Container Registry? [y/n]: n
+registry-creds was successfully configured
+
+$ minikube addons enable registry-creds
 ```
 
 - Iniciamos **minikube** con el siguiente comando:
