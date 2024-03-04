@@ -32,7 +32,7 @@ $ helm repo update
 $ mkcert -key-file key.pem -cert-file cert.pem codigofacilito.local *.codigofacilito.local
 ```
 
-- Configuramos **minikube** según las siguientes opciones:
+- Configuramos **minikube** según las siguientes opciones, más información [aquí](https://minikube.sigs.k8s.io/docs/handbook/registry/):
 ```bash
 $ minikube config set cpus 4
 $ minikube config set memory 8192
