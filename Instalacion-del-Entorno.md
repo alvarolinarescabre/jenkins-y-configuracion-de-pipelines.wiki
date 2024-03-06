@@ -41,6 +41,8 @@ $ minikube config set insecure-registry git.codigofacilito.local
 
 - Configuramos el repo privado del tipo **Docker Registry**, con los siguientes datos, más información [aquí](https://minikube.sigs.k8s.io/docs/handbook/registry/):
 ```bash
+$ minikube addons configure registry-creds
+
 Do you want to enable AWS Elastic Container Registry? [y/n]: n
 
 Do you want to enable Google Container Registry? [y/n]: n
