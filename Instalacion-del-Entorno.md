@@ -80,6 +80,11 @@ $ minikube addons configure ingress - (Cómo parámetro colocamos: kube-system/m
 $ minikube addons enable ingress
 ```
 
+- Creamos el **Namespace** `jenkins`con el siguiente comando:
+```bash
+$ kubectl create ns jenkins
+```
+
 - Una vez iniciado el **minikube**, aplicamos las plantillas de dependencias de **Kubernetes**, esto para que **Jenkins** pueda desplegar la aplicación en el cluster, en el **Namespace** `default` y para ello ejecutamos el siguiente comando:
 ```bash
 $ kubectl apply -f k8s/jenkins-k8s-deps.yaml
