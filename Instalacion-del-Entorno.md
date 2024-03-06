@@ -39,6 +39,11 @@ $ minikube config set memory 8192
 $ minikube config set insecure-registry git.codigofacilito.local
 ```
 
+- Iniciamos **minikube** con el siguiente comando:
+```bash
+$ minikube start
+```
+
 - Configuramos el repo privado del tipo **Docker Registry**, con los siguientes datos, más información [aquí](https://minikube.sigs.k8s.io/docs/handbook/registry/):
 ```bash
 $ minikube addons configure registry-creds
@@ -58,8 +63,9 @@ registry-creds was successfully configured
 $ minikube addons enable registry-creds
 ```
 
-- Iniciamos **minikube** con el siguiente comando:
+- Reiniciamos **minikube** con el siguiente comando:
 ```bash
+$ minikube stop
 $ minikube start
 ```
 
