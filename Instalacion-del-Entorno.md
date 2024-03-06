@@ -29,6 +29,7 @@ $ helm repo update
 
 - Creamos los certificados para `codigofacilito.local` con la herramienta de [mkcert](https://github.com/FiloSottile/mkcert).
 ```bash
+$ mkcert -install
 $ mkcert -key-file key.pem -cert-file cert.pem codigofacilito.local *.codigofacilito.local
 ```
 
